@@ -1,0 +1,18 @@
+{
+  "start.already_registered": "Siz allaqachon biz bilan birgasiz! 💛\n\nO‘yinga o‘ting va o‘z mahoratingizni namoyon eting! 🤩",
+  "start.select_language": "Iltimos, tilni tanlang / Пожалуйста, выберите язык:",
+
+  "button.share_phone": "📱 Raqamni ulashish",
+  "button.start_game": "🔗 O‘yinga oʻtish",
+
+  "registration.enter_phone": "📱 Profil yaratish uchun telefon raqamingizni yuboring:",
+  "registration.phone_success": "Rahmat! Sizning telefon raqamingiz: {{phone}}",
+  "registration.enter_nickname": "<b>Oʻzingizga taxallus tanlang</b> 🎮\n\nBu sizning profilingizda va yetakchilar ro‘yxatida koʻrinadi 👀\n\nLotincha harflar, raqamlar yoki pastki chiziqlardan foydalaning ✏️\nMasalan: <code>storm_hunter</code> 💪\n\n<i>Havotir olmang, keyinroq taxallusni oʻzgartirishingiz mumkin 😉</i>",
+  "registration.nickname_success": "Laqab <b>{{nickname}}</b> qabul qilindi! 🚀",
+  "registration.success": "🎉 Hammasi tayyor, <b>{{nickname}}</b>!\n\nEndi siz mini-o‘yinlarda qatnashib, ball to‘plashingiz va kunning eng yaxshi o‘yinchisi bo‘lishingiz mumkin! 🏆\n\nHar kun — haqiqiy sovrin yutib olish imkoniyati! 💸\n\nTugmani bosing va boshlang!",
+
+  "error.nickname_validation": "Laqab kamida 3 belgidan iborat boʻlishi kerak. Lotin harflari, raqamlar va pastki chiziqlarga ruxsat beriladi. Yana bir bor urinib ko‘ring! 😉",
+  "error.nickname_taken": "Afsuski, <b>{{nickname}}</b> allaqachon band 😕\n\nOʻzingizga xosroq taxallus tanlang!",
+  "error.registration": "Ro‘yxatdan o‘tishda xatolik yuz berdi 😢 Bir necha soniyadan keyin qayta urinib ko‘ring.",
+  "error.already_registered": "Siz allaqachon ro‘yxatdan o‘tgansiz! ⚡️\nDavom etish uchun menyudan foydalaning ⬇️"
+}

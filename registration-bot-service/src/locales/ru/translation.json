@@ -1,0 +1,18 @@
+{
+  "start.already_registered": "Ты уже с нами! \uD83D\uDC9B\n\t\t\t\t\nПереходи в игру и покажи, на что способен! \uD83E\uDD29",
+  "start.select_language": "Пожалуйста, выберите язык / Iltimos, tilni tanlang:",
+
+  "button.share_phone": "📱 Поделиться номером",
+  "button.start_game": "🔗 Перейти в игру",
+
+  "registration.enter_phone": "\uD83D\uDCF1 Поделись своим номером телефона, чтобы мы могли создать для тебя профиль:",
+  "registration.phone_success": "Спасибо! Ваш номер телефона: {{phone}}",
+  "registration.enter_nickname": "<b>Выбери свой игровой никнейм</b> \uD83C\uDFAE\n\nОн будет виден в профиле и лидерборде \uD83D\uDC40\n\nИспользуй латиницу, цифры или подчёркивания ✏\uFE0F\nНапример: <code>storm_hunter</code> \uD83D\uDCAA\n\n<i>Не волнуйся, ты всегда сможешь поменять ник позже \uD83D\uDE09</i>",
+  "registration.nickname_success": "Ник <b>{{nickname}}</b> принят! \uD83D\uDE80",
+  "registration.success": "\uD83C\uDF89 Всё настроено, <b>{{nickname}}</b>!\n\nТеперь ты можешь сражаться в мини-играх, зарабатывать очки и попасть в топ игроков дня! \uD83C\uDFC6  \n\nКаждый день — новый шанс на реальный приз \uD83D\uDCB8\n\nЖми кнопку и начинай!",
+
+  "error.nickname_validation": "Ник должен быть на латинице, от 3 символов, без пробелов. Допускаются цифры и подчёркивания. Попробуй ещё раз! \uD83D\uDE09",
+  "error.nickname_taken": "Ой, <b>{{nickname}}</b> уже кто-то занял \uD83D\uDE15  \n\nПридумай что-то уникальное — ты ведь особенный!",
+  "error.registration": "Что-то пошло не так при регистрации \uD83D\uDE22 Попробуй снова через пару секунд'",
+  "error.already_registered": "Ты уже зарегистрирован! ⚡\uFE0F \n\t\t\tИспользуй меню, чтобы продолжить ⬇\uFE0F"
+}
