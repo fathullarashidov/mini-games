@@ -1,5 +1,6 @@
 import axios from 'axios';
 import { IUser } from './types';
+import { dotenvConfig } from './dotenv';
 
 export const registerUser = async (user: IUser) => {
 	if (!user) {
@@ -21,15 +22,11 @@ export const registerUser = async (user: IUser) => {
 	console.log('PAYLOAD', payload);
 
 	try {
-		const response = await axios.post(
-			'https://api.totaligram.xyz/users',
-			payload,
-			{
-				headers: {
-					'Content-Type': 'application/json'
-				}
+		const response = await axios.post(`${dotenvConfig.apiUrl}/users`, payload, {
+			headers: {
+				'Content-Type': 'application/json'
 			}
-		);
+		});
 		console.log('Пользователь успешно зарегистрирован:', response.data);
 		return true;
 	} catch (error) {
@@ -40,7 +37,7 @@ export const registerUser = async (user: IUser) => {
 
 export const checkUserId = async (chat_id: string): Promise<any> => {
 	try {
-		const response = await axios.get('https://api.totaligram.xyz/users', {
+		const response = await axios.get(`${dotenvConfig.apiUrl}/users`, {
 			params: { chat_id }
 		});
 		return response.data?.chat_id ? response : null;
@@ -52,7 +49,7 @@ export const checkUserId = async (chat_id: string): Promise<any> => {
 
 export const checkUserName = async (username: string): Promise<any> => {
 	try {
-		const response = await axios.get('https://api.totaligram.xyz/users', {
+		const response = await axios.get(`${dotenvConfig.apiUrl}/users`, {
 			params: { username }
 		});
 		return response.data?.username ? response : null;

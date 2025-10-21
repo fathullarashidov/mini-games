@@ -1,10 +1,10 @@
 import TelegramBot from 'node-telegram-bot-api';
-import { TELEGRAM_BOT_TOKEN } from './envConfig';
 import i18n, { initI18n } from './locales/i18n';
 import { checkUserId, checkUserName, registerUser } from './api';
 import { IUser } from './types';
+import { dotenvConfig } from './dotenv';
 
-const bot = new TelegramBot(TELEGRAM_BOT_TOKEN, { polling: true });
+const bot = new TelegramBot(dotenvConfig.botToken, { polling: true });
 
 // Хранилище данных пользователей
 const users: { [chatId: number]: IUser } = {};
@@ -18,11 +18,13 @@ const removeKeyboard = async (chatId: number, messageId?: number) => {
 			{ chat_id: chatId, message_id: messageId }
 		);
 	} catch (error: any) {
+		const desc = error.response?.body?.description || '';
 		if (
-			error.response?.body?.description ===
-			"Bad Request: message can't be edited"
+			desc.includes("message can't be edited") ||
+			desc.includes('message is not modified')
 		) {
-			console.warn('Нельзя редактировать сообщение:', messageId);
+			// Эти ошибки можно безопасно игнорировать
+			console.warn(`[Telegram WARN] Игнорируем: ${desc}`);
 		} else {
 			console.error('Ошибка при удалении клавиатуры:', error);
 		}
@@ -96,7 +98,7 @@ const removeReplyKeyboard = async (chatId: number, text: string) => {
 								[
 									{
 										text: i18n.t('button.start_game', { lng: user.language }),
-										web_app: { url: `https://totaligram.xyz` }
+										web_app: { url: dotenvConfig.clientUrl }
 									}
 								]
 							]
@@ -237,7 +239,7 @@ const removeReplyKeyboard = async (chatId: number, text: string) => {
 									text: i18n.t('button.start_game', {
 										lng: user.language
 									}),
-									web_app: { url: `https://totaligram.xyz` }
+									web_app: { url: dotenvConfig.clientUrl }
 								}
 							]
 						]

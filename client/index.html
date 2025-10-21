@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+
+    <link
+      href="https://db.onlinewebfonts.com/c/1bd3de6fcdd9ba7750e5a353dc6ef6e3?family=SF+Pro+Text+Medium"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://db.onlinewebfonts.com/c/060fd297f19446447a9a1325ad5b889b?family=SF+Pro+Rounded"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://db.onlinewebfonts.com/c/4b57277e89dfdd30c9a6b69acaf78d3a?family=SF+Pro"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link rel="stylesheet" href="/fonts/fonts.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js?56"></script>
+    <title>Storm</title>
+  </head>
+  <body style="background-color: #0c1ebb">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const tg = window.Telegram?.WebApp;
+        if (!tg) {
+          console.warn("Telegram WebApp API не найден");
+          return;
+        }
+
+        tg.ready(); // Готовим API
+        tg.requestFullscreen();
+        tg.expand(); // Расширяем окно
+        tg.disableVerticalSwipes();
+        tg.isVerticalSwipesEnabled = false;
+      });
+    </script>
+  </body>
+</html>
